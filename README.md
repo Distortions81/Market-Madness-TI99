@@ -20,7 +20,6 @@ together.
 | `market_madness_ti99_4a_patched.bas` | Same program with small bug and compatibility fixes. |
 | `TRANSCRIPTION_NOTES.md` | Static checks, known fixes, and low-confidence transcription areas. |
 | `scans/` | Original magazine listing pages used for transcription. |
-| `tools/check_basic.py` | Static checker for the line-numbered BASIC files. |
 | `tools/check_xdt99.sh` | Optional strict tokenization check using `xbas99`. |
 
 ## Running
