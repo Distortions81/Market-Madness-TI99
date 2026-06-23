@@ -49,15 +49,7 @@ The patched version:
 ## Validation
 
 Run the static checker after editing either BASIC file:
-
-```sh
-python3 tools/check_basic.py
-```
-
-The checker verifies line ordering, duplicate line numbers, balanced quotes,
-internal line-number references, and `FOR`/`NEXT` balance.
-
-For a stronger TI-specific check, install or clone
+Install or clone
 [`xdt99`](https://github.com/endlos99/xdt99) and run:
 
 ```sh
@@ -65,9 +57,3 @@ XBAS99=/path/to/xdt99/xbas99.py tools/check_xdt99.sh
 ```
 
 That check asks `xbas99` to encode both listings in strict mode.
-
-## Copyright
-
-The original program and magazine scans remain the property of their original
-rightsholders. This repository is a preservation transcription and does not
-grant a new license to the original published material.
