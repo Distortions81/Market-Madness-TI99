@@ -11,21 +11,15 @@ Program: `MARKET MADNESS`, TI-99/4A with the TI Extended BASIC cartridge.
 - `scans/home-computer-magazine-1984-09-page-116.png`: first source page.
 - `scans/home-computer-magazine-1984-09-page-117.png`: second source page.
 
+The archived disk version and comparison are documented separately in
+[DISK_VARIANT.md](DISK_VARIANT.md). The printed-listing transcription is unchanged.
+
 ## Static Checks Performed
 
-Run:
+The earlier checks below describe the printed-listing and patched versions.
+For the current three-file strict tokenization check, see [README.md](README.md#validation).
 
-```sh
-python3 tools/check_basic.py
-```
-
-Optional TI-specific tokenizer check:
-
-```sh
-XBAS99=/path/to/xdt99/xbas99.py tools/check_xdt99.sh
-```
-
-Current results:
+Earlier results:
 
 - Faithful transcription: 142 numbered BASIC lines, ordered 100-1510.
 - Patched transcription: 155 numbered BASIC lines, ordered 100-1510.
@@ -35,7 +29,7 @@ Current results:
 - `ON ... GOTO` line references point to existing lines.
 - `FOR`/`NEXT` count matches: 26 `FOR`, 26 `NEXT`.
 - `SUB D(TDV)` delay routine is present.
-- Both listings encode cleanly with `xbas99 -s`.
+- Both original repository listings encoded cleanly with `xbas99 -s`; all three current listings also pass.
 
 ## Bugs And Logic Issues Found
 
@@ -142,3 +136,7 @@ details difficult to read exactly:
 
 These affect screen layout more than gameplay. The transcribed version is
 normalized for readability.
+
+The decoded disk also contains the colon before `USING` on lines 520, 960,
+1300 and 1410. The patched version retains its split-line forms. Small screen
+layout corrections were drawn from the disk; the existing logic fixes remain.
